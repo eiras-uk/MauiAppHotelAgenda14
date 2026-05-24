@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppHotel.NewPage1"
+             Title="Sobre o Desenvolvedor"
+             BackgroundColor="#F8FAFC">
+
+    <!-- Caixa para empilhar as pecinhas para baixo -->
+    <VerticalStackLayout Spacing="20" Padding="30" VerticalOptions="Center">
+
+        <!-- Pecinha com um título bonito -->
+        <Label Text="Desenvolvedor do Projeto"
+               FontSize="24"
+               FontAttributes="Bold"
+               TextColor="#1E1B4B"
+               HorizontalOptions="Center" />
+
+        <!-- o meu Nome -->
+        <Label Text="Nome: Lúcia de Fátima Eiras"
+               FontSize="18"
+               TextColor="#334155"
+               HorizontalOptions="Center" />
+
+        <!-- o Ano -->
+        <Label Text="Ano de Desenvolvimento: 2026"
+               FontSize="16"
+               TextColor="#475569"
+               HorizontalOptions="Center" />
+
+        <!-- o Botão para Voltar -->
+        <Button Text="Voltar para o Início"
+                Clicked="QuandoClicarNoBotaoVoltar"
+                BackgroundColor="#6366F1"
+                TextColor="White"
+                CornerRadius="10"
+                Margin="0,20,0,0" />
+
+    </VerticalStackLayout>
+</ContentPage>
